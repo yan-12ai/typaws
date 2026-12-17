@@ -2,7 +2,9 @@
 
 **A desk pet that types along with you.** A little critter sits on your screen and keeps you company while you work, study or game. It taps the keys you press, clicks when you click and dozes off when you take a break.
 
-![An orange tabby cat behind a keyboard with one paw on a mouse](images/typaws.png)
+![An orange cat types along as text appears in a notes window, then gets petted](images/typaws-demo.gif)
+
+[▶ Watch the full demo](images/typaws-demo.mp4)
 
 ### [⬇ Download Typaws for Windows](https://github.com/yan-12ai/typaws/releases/latest/download/Typaws.exe)
 
