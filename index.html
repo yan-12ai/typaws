@@ -47,6 +47,14 @@ figure{margin:0;background:var(--card);border:1px solid var(--line);border-radiu
 figure img{display:block;margin:0 auto 6px;border-radius:50%;background:radial-gradient(circle,var(--glow) 0 62%,transparent 64%)}
 figcaption b{display:block;font-size:14px}
 figcaption span{font-size:12px;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.shot{padding:14px 14px 12px;text-align:left}
+.shot>img{display:block;width:100%;height:auto;margin:0 0 10px;border-radius:12px;background:radial-gradient(ellipse at 50% 60%,var(--glow),transparent 70%)}
+.shot figcaption{display:flex;align-items:center;gap:10px}
+.shot figcaption img{margin:0;border-radius:50%;background:var(--glow);flex:none}
+.shot figcaption>span{font-size:inherit;color:var(--ink);text-align:left}
+.shot figcaption b{font-size:15px}
+.shot figcaption span span{display:block;font-size:13px;color:var(--soft)}
 ol{padding-left:22px;margin:0}
 ol li{margin:0 0 10px}
 kbd{font-family:inherit;font-size:13px;background:var(--kbd);color:var(--ink);border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:1px 6px}
@@ -88,26 +96,26 @@ footer{padding:32px 0 48px;color:var(--soft);font-size:14px;border-top:1px solid
 
   <section id="critters">
     <h2>18 critters</h2>
-    <p class="sub">Pick your favourite from the tray menu. Switch any time.</p>
-    <div class="faces">
-        <figure><img src="images/faces/midnight.png" alt="Midnight the black cat" width="80" height="80" loading="lazy"><figcaption><b>Midnight</b><span>Black cat</span></figcaption></figure>
-        <figure><img src="images/faces/tabby.png" alt="Marmalade the orange tabby" width="80" height="80" loading="lazy"><figcaption><b>Marmalade</b><span>Orange tabby</span></figcaption></figure>
-        <figure><img src="images/faces/calico.png" alt="Patches the calico" width="80" height="80" loading="lazy"><figcaption><b>Patches</b><span>Calico</span></figcaption></figure>
-        <figure><img src="images/faces/siamese.png" alt="Mocha the siamese" width="80" height="80" loading="lazy"><figcaption><b>Mocha</b><span>Siamese</span></figcaption></figure>
-        <figure><img src="images/faces/shiba.png" alt="Kinako the shiba" width="80" height="80" loading="lazy"><figcaption><b>Kinako</b><span>Shiba</span></figcaption></figure>
-        <figure><img src="images/faces/beagle.png" alt="Biscuit the puppy" width="80" height="80" loading="lazy"><figcaption><b>Biscuit</b><span>Puppy</span></figcaption></figure>
-        <figure><img src="images/faces/fox.png" alt="Ember the fox" width="80" height="80" loading="lazy"><figcaption><b>Ember</b><span>Fox</span></figcaption></figure>
-        <figure><img src="images/faces/panda.png" alt="Dumpling the panda" width="80" height="80" loading="lazy"><figcaption><b>Dumpling</b><span>Panda</span></figcaption></figure>
-        <figure><img src="images/faces/redpanda.png" alt="Maple the red panda" width="80" height="80" loading="lazy"><figcaption><b>Maple</b><span>Red panda</span></figcaption></figure>
-        <figure><img src="images/faces/bunny.png" alt="Mochi the bunny" width="80" height="80" loading="lazy"><figcaption><b>Mochi</b><span>Bunny</span></figcaption></figure>
-        <figure><img src="images/faces/bear.png" alt="Bramble the bear" width="80" height="80" loading="lazy"><figcaption><b>Bramble</b><span>Bear</span></figcaption></figure>
-        <figure><img src="images/faces/koala.png" alt="Eucy the koala" width="80" height="80" loading="lazy"><figcaption><b>Eucy</b><span>Koala</span></figcaption></figure>
-        <figure><img src="images/faces/raccoon.png" alt="Bandit the raccoon" width="80" height="80" loading="lazy"><figcaption><b>Bandit</b><span>Raccoon</span></figcaption></figure>
-        <figure><img src="images/faces/hamster.png" alt="Nibbles the hamster" width="80" height="80" loading="lazy"><figcaption><b>Nibbles</b><span>Hamster</span></figcaption></figure>
-        <figure><img src="images/faces/frog.png" alt="Lily the frog" width="80" height="80" loading="lazy"><figcaption><b>Lily</b><span>Frog</span></figcaption></figure>
-        <figure><img src="images/faces/penguin.png" alt="Waddles the penguin" width="80" height="80" loading="lazy"><figcaption><b>Waddles</b><span>Penguin</span></figcaption></figure>
-        <figure><img src="images/faces/pig.png" alt="Truffle the piglet" width="80" height="80" loading="lazy"><figcaption><b>Truffle</b><span>Piglet</span></figcaption></figure>
-        <figure><img src="images/faces/snake.png" alt="Noodle the snake" width="80" height="80" loading="lazy"><figcaption><b>Noodle</b><span>Snake</span></figcaption></figure>
+    <p class="sub">Pick your favourite from the right-click menu and switch any time. Every critter comes with its own matching keyboard and mouse.</p>
+    <div class="shots">
+        <figure class="shot"><img src="images/shots/midnight.webp" alt="Midnight the black cat sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/midnight.png" alt="" width="28" height="28"><span><b>Midnight</b><span>Black cat</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/tabby.webp" alt="Marmalade the orange tabby sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/tabby.png" alt="" width="28" height="28"><span><b>Marmalade</b><span>Orange tabby</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/calico.webp" alt="Patches the calico sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/calico.png" alt="" width="28" height="28"><span><b>Patches</b><span>Calico</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/siamese.webp" alt="Mocha the siamese sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/siamese.png" alt="" width="28" height="28"><span><b>Mocha</b><span>Siamese</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/shiba.webp" alt="Kinako the shiba sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/shiba.png" alt="" width="28" height="28"><span><b>Kinako</b><span>Shiba</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/beagle.webp" alt="Biscuit the puppy sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/beagle.png" alt="" width="28" height="28"><span><b>Biscuit</b><span>Puppy</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/fox.webp" alt="Ember the fox sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/fox.png" alt="" width="28" height="28"><span><b>Ember</b><span>Fox</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/panda.webp" alt="Dumpling the panda sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/panda.png" alt="" width="28" height="28"><span><b>Dumpling</b><span>Panda</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/redpanda.webp" alt="Maple the red panda sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/redpanda.png" alt="" width="28" height="28"><span><b>Maple</b><span>Red panda</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/bunny.webp" alt="Mochi the bunny sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/bunny.png" alt="" width="28" height="28"><span><b>Mochi</b><span>Bunny</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/bear.webp" alt="Bramble the bear sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/bear.png" alt="" width="28" height="28"><span><b>Bramble</b><span>Bear</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/koala.webp" alt="Eucy the koala sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/koala.png" alt="" width="28" height="28"><span><b>Eucy</b><span>Koala</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/raccoon.webp" alt="Bandit the raccoon sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/raccoon.png" alt="" width="28" height="28"><span><b>Bandit</b><span>Raccoon</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/hamster.webp" alt="Nibbles the hamster sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/hamster.png" alt="" width="28" height="28"><span><b>Nibbles</b><span>Hamster</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/frog.webp" alt="Lily the frog sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/frog.png" alt="" width="28" height="28"><span><b>Lily</b><span>Frog</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/penguin.webp" alt="Waddles the penguin sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/penguin.png" alt="" width="28" height="28"><span><b>Waddles</b><span>Penguin</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/pig.webp" alt="Truffle the piglet sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/pig.png" alt="" width="28" height="28"><span><b>Truffle</b><span>Piglet</span></span></figcaption></figure>
+        <figure class="shot"><img src="images/shots/snake.webp" alt="Noodle the snake sitting at a keyboard and mouse" width="480" height="429" loading="lazy"><figcaption><img src="images/faces/snake.png" alt="" width="28" height="28"><span><b>Noodle</b><span>Snake</span></span></figcaption></figure>
     </div>
   </section>
 
