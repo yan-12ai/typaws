@@ -1,6 +1,6 @@
 # Typaws
 
-**A desk pet that types along with you.** A little critter sits on your screen, taps the keys you press, clicks when you click and dozes off when you take a break.
+**A desk pet that types along with you.** A little critter sits on your screen and keeps you company while you work, study or game. It taps the keys you press, clicks when you click and dozes off when you take a break.
 
 ![An orange tabby cat behind a keyboard with one paw on a mouse](images/typaws.png)
 
@@ -14,9 +14,10 @@ Free · Windows 10 and 11 · 3 MB download · about 7 MB of memory
 - **18 critters**: cats, a shiba, a puppy, a fox, pandas, a bunny, a bear, a koala, a raccoon, a hamster, a frog, a penguin, a piglet and a snake.
 - **Five camera views**, 65% or full-size keyboard, facing you or the critter.
 - **Dress up** with hats, glasses and headphones. Pet its head for hearts and purrs.
-- **Stream overlay for OBS** with a transparent background, plus a green-screen link for virtual cameras.
 - **Privacy mode** (`Ctrl+Alt+P`) covers its eyes and hides the keys while you type a password.
 - **Lightweight**: native Windows app, about 7 MB of memory and under 1% CPU.
+- **Updates itself** quietly when a new version comes out.
+- **Bonus for streamers**: an optional OBS overlay with a transparent background.
 
 ## Install
 
@@ -36,7 +37,9 @@ To uninstall: **Settings → Apps → Typaws → Uninstall**.
 | `Ctrl+Alt+T` | Click-through |
 | `Ctrl+Alt+K` | Flip the keyboard |
 
-## Streaming (OBS)
+## Bonus: show it on stream (OBS)
+
+If you stream or record, your critter can come along:
 
 1. Right-click the critter → **Stream overlay → Copy OBS link**.
 2. In OBS add a **Browser** source and paste the link as the URL. The background is see-through.
@@ -44,7 +47,7 @@ To uninstall: **Settings → Apps → Typaws → Uninstall**.
 
 ## Privacy
 
-Typaws only turns key presses into paw animations. It never records, saves or sends what you type. The stream overlay is served only on your own PC (`127.0.0.1`).
+Typaws only turns key presses into paw animations. It never records, saves or sends what you type. The only thing it connects to is GitHub, to check for updates (turn it off in **Updates → Update automatically**). The stream overlay is served only on your own PC (`127.0.0.1`).
 
 ## Problems or ideas?
 
